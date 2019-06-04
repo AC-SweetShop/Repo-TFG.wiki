@@ -15,7 +15,7 @@ La ecuación mostrada anteriormente pertenecería a la regresión lineal simple.
 ![ecuacion_lineal_multiple](https://wikimedia.org/api/rest_v1/media/math/render/svg/d63692303754bc119b2143a6226f2a8b09171bc9)  
 
 #### Enlace a Documentos:
-- [Regresión Lineal] (https://github.com/AC-SweetShop/Repo-TFG/blob/master/MACHINE%20LEARNING/ML-002:%20Teoria%20e%20Implementacion%20Regresion%20Lineal./ML-002%20Regresi%C3%B3n%20Lineal.ipynb)
+- [Regresión Lineal](https://github.com/AC-SweetShop/Repo-TFG/blob/master/MACHINE%20LEARNING/ML-002:%20Teoria%20e%20Implementacion%20Regresion%20Lineal./ML-002%20Regresi%C3%B3n%20Lineal.ipynb)
 
 ## Regresión Logística.
 
@@ -32,7 +32,7 @@ El modelo es entonces obtenido a base de lo que cada ensayo (valor de i) y el co
 
 ![ecuacion_logistica_modelo](https://wikimedia.org/api/rest_v1/media/math/render/svg/e10e32e9637672aebefe01dfb16c23af00d86f76)  
 
-#### Enlace a documentos:
+#### Enlace a Documentos:
 - [Regresión Logística](https://github.com/AC-SweetShop/Repo-TFG/blob/master/MACHINE%20LEARNING/ML-006%20Regresi%C3%B3n%20log%C3%ADstica/ML-006%20Regresi%C3%B3n%20log%C3%ADstica.ipynb)
 
 ## Futuros añadidos.
