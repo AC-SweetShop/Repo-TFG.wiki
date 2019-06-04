@@ -1,7 +1,5 @@
 # Herramientas y Entornos.
-## Instalación de Entornos.
-
-### Instalación Python.
+## Instalación Python.
 #### Sistemas Debian
 1. Comprobamos la versión actual de pyhton instalada.
 ```bash
@@ -46,6 +44,20 @@ en hilos paralelos para acelerar su compilación.
 ```bash
 $ make -j 8
 ```
+## Instalación Anaconda Navigator.
+Para instalar Anaconda Navigator, serán necesarias una serie de Dependencias para Qt (framework para aplicaciones de escritorio). Para instalar las dependecias ejecutamos el siguiente comando en función al sistema que tengamos instalado.
+#### Debian
+```bash
+apt-get install libgl1-mesa-glx libegl1-mesa libxrandr2 libxrandr2 libxss1 libxcursor1 libxcomposite1 libasound2 libxi6 libxtst6
+```
+#### ArchLinux
+```bash
+pacman -Sy libxau libxi libxss libxtst libxcursor libxcomposite libxdamage libxfixes libxrandr libxrender mesa-libgl  alsa-lib libglvnd
+```
+Lo siguiente que deberemos hacer es descargar la versión que deseemos de Anaconda de la página oficial:
+
+- [Descargar Anaconda para Linux](https://www.anaconda.com/distribution/#download-section)
+
 ## Clonar Repositorio.
 
 ## Apertura de documentos.
