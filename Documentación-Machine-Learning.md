@@ -14,6 +14,9 @@ La ecuación mostrada anteriormente pertenecería a la regresión lineal simple.
 
 ![ecuacion_lineal_multiple](https://wikimedia.org/api/rest_v1/media/math/render/svg/d63692303754bc119b2143a6226f2a8b09171bc9)  
 
+#### Enlace a Documentos:
+- [Regresión Lineal] (https://github.com/AC-SweetShop/Repo-TFG/blob/master/MACHINE%20LEARNING/ML-002:%20Teoria%20e%20Implementacion%20Regresion%20Lineal./ML-002%20Regresi%C3%B3n%20Lineal.ipynb)
+
 ## Regresión Logística.
 
 Si la regresión lineal se encarga de predecir variables cuantitativas, la regresión logística tiene como salida una variable cualitativa, (aquellas variables que pueden adoptar únicamente dos opciones, 0-1,true-false…).
