@@ -58,6 +58,17 @@ Lo siguiente que deberemos hacer es descargar la versión que deseemos de Anacon
 
 - [Descargar Anaconda para Linux](https://www.anaconda.com/distribution/#download-section)
 
+Una vez se haya descargado podemos verificar la integridad del archivo descargado con el siguiente comando:
+```bash
+sha256sum /path/filename
+```
+El hash que nos devuelve tenemos que vereficarlo y comprobarlo con los hashes de las versiones incluidas en el siguiente enlace:
+
+- [Comprobar Hashes de instalación Anaconda](https://docs.anaconda.com/anaconda/install/hashes/)  
+
+Si el hash coincide querrá decir que la integridad de los datos es correcta.
+
+
 ## Clonar Repositorio.
 
 ## Apertura de documentos.
