@@ -1,4 +1,4 @@
 * Home
 - Documentación
-* * Documentación DataScience
-* * Documentación Machine Learning
+ * Documentación DataScience
+ * Documentación Machine Learning
