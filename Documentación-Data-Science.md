@@ -17,12 +17,13 @@ Un Data Quality Manager por norma general suele exigir los siguientes atributos 
 
 En el proyecto los datasets se tratan según la necesidad del mismo. En el fichero de documentación sobre Análisi de Datos se tratan los siguientes aspectos del dataset:
 - **Duplicados**.  
--- Asegurarse de que datos que no debieran estar duplicados no lo están (por ejemplo, numeros de telefono)  
--- Revisar si hay columnas que tengan un alto numero de duplicados, ya que pueden no aportar mucha informacion  
+En este paso se verifica que no haya datos que esten repetidos y deban ser unicos (como Primary Keys en BD relacionales). Además se revisará si hay columnas que tengan un alto numero de duplicados, ya que esto nunca nos aportará mucha información y solo hará que el conjunto de datos sea más dificil de manejar.  
 - **Valores Inexistentes**.  
 - **Valores Extremos (Outliers)**.  
--- Son aquellos valores que tienen un score 'Z' mayor de tres, es decir, que se alejan 3 veces o más de la desviación standard de la media  
-- **Agrupación y Distribución de variables**
+Son aquellos valores que tienen un score 'Z' mayor de tres, es decir, que se alejan 3 veces o más de la desviación standard de la media  
+### Distribución de Variables.
+
+### Comparaciones.
 
 ## Visualización de Datos
 
