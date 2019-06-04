@@ -33,9 +33,12 @@ Esta distribución también es importante por su relación con la estimación po
 ![distribucion_gauss](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Normal_distribution_pdf.png/325px-Normal_distribution_pdf.png)  
 En esta gráfica, la linea verde representaría la distribución normal estándar.
 
-Para implementar los modelos de regresión, en el proyecto se comprueban las variables lineales y categóricas
+Para implementar los modelos de regresión, en el proyecto se comprueban las variables lineales y categóricas.  
+
 ### Comparaciones.
 
+#### Enlace a Documentos:
+- [Análisis Exploratorio de Datos](https://github.com/AC-SweetShop/Repo-TFG/blob/master/DATA%20SCIENCE/DS-004:%20Analisis%20Exploratorio%20de%20Datos/DS-004%20Analisis%20Exploratorio%20de%20Datos.ipynb)  
 ## Visualización de Datos
 
 ### Librerías de Visualización.
