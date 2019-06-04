@@ -1,6 +1,6 @@
 # Herramientas y Entornos.
 ## Instalación Python.
-#### Sistemas Debian
+### Sistemas Debian
 1. Comprobamos la versión actual de pyhton instalada.
 ```bash
 $ python --version
@@ -18,12 +18,12 @@ $ sudo apt-get update
 $ sudo apt-get install python3.6
 ```
 
-#### Arch Linux.
+### Arch Linux.
 ```bash
 pacman -S python
 ```
 
-#### Compilar Python desde Source.
+### Compilar Python desde Source.
 Obtenemos  el Gzipped source tarball de la pagina oficial con **wget**
 ```bash
 $ wget https://www.python.org/ftp/python/3.6.5/Python-3.6.5.tgz
