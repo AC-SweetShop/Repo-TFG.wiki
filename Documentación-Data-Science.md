@@ -2,6 +2,12 @@
 
 ## Análisis de Datos
 
+### Calidad de los datos.
+
+### Valores Extremos (Outliers).
+
+### Agrupación y Distribución de Variables.
+
 ## Visualización de Datos
 
 ### Librerías de Visualización.
