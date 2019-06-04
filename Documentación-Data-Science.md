@@ -19,8 +19,8 @@ En el proyecto los datasets se tratan según la necesidad del mismo. En el fiche
 - **Duplicados**.  
 -- Asegurarse de que datos que no debieran estar duplicados no lo están (por ejemplo, numeros de telefono)  
 -- Revisar si hay columnas que tengan un alto numero de duplicados, ya que pueden no aportar mucha informacion  
-- **Valores Inexistentes**.
-- **Valores Extremos (Outliers)**.
+- **Valores Inexistentes**.  
+- **Valores Extremos (Outliers)**.  
 -- Son aquellos valores que tienen un score 'Z' mayor de tres, es decir, que se alejan 3 veces o más de la desviación standard de la media  
 - **Agrupación y Distribución de variables**
 
