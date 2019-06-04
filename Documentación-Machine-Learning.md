@@ -7,13 +7,13 @@ El término regresión se utilizó por primera vez en el estudio de variables an
 El término lineal se emplea para distinguirlo del resto de técnicas de regresión, que emplean modelos basados en cualquier clase de función matemática. Los modelos lineales son una explicación simplificada de la realidad, mucho más ágiles y con un soporte teórico mucho más extenso por parte de la matemática y la estadística.  
 Teóricamente, el modelo lineal se puede definir como:  
 
-![ecuacion_lineal_simple](https://wikimedia.org/api/rest_v1/media/math/render/svg/604ec4765565e5860d9642d5a1c83c21b2975fbe)
+![ecuacion_lineal_simple](https://wikimedia.org/api/rest_v1/media/math/render/svg/604ec4765565e5860d9642d5a1c83c21b2975fbe)  
 
 Según la cantidad de variables independientes que se desean contrastar estaremos ante un modelo de regresión lineal simple o múltiple.  
 La ecuación mostrada anteriormente pertenecería a la regresión lineal simple. La regresión lineal múltiple viene definida por la siguiente ecuación:  
 
 ![ecuacion_lineal_multiple]
-(https://wikimedia.org/api/rest_v1/media/math/render/svg/d63692303754bc119b2143a6226f2a8b09171bc9)
+(https://wikimedia.org/api/rest_v1/media/math/render/svg/d63692303754bc119b2143a6226f2a8b09171bc9)  
 
 ## Regresión Logística.
 ## Futuros añadidos.
