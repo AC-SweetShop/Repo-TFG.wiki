@@ -12,8 +12,7 @@ Teóricamente, el modelo lineal se puede definir como:
 Según la cantidad de variables independientes que se desean contrastar estaremos ante un modelo de regresión lineal simple o múltiple.  
 La ecuación mostrada anteriormente pertenecería a la regresión lineal simple. La regresión lineal múltiple viene definida por la siguiente ecuación:  
 
-![ecuacion_lineal_multiple]
-(https://wikimedia.org/api/rest_v1/media/math/render/svg/d63692303754bc119b2143a6226f2a8b09171bc9)  
+![ecuacion_lineal_multiple](https://wikimedia.org/api/rest_v1/media/math/render/svg/d63692303754bc119b2143a6226f2a8b09171bc9)  
 
 ## Regresión Logística.
 ## Futuros añadidos.
