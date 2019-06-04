@@ -1,7 +1,7 @@
 # Herramientas y Entornos.
 ## Instalación de Entornos.
 
-### Python.
+### Instalación Python.
 #### Sistemas Debian
 1. Comprobamos la versión actual de pyhton instalada.
 ```bash
