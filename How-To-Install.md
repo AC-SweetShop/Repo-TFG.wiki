@@ -2,9 +2,7 @@
 ## Instalación de Entornos.
 
 ### Python.
-#### 
-En sistemas Debian podemos instalar Python siguiendo esta serie de pasos.
-
+#### Sistemas Debian
 1. Comprobamos la versión actual de pyhton instalada.
 ```bash
 $ python --version
@@ -20,6 +18,11 @@ En **Ubuntu 14.04** y **Ubuntu 16.04** Python 3.6 deberá ser descargado a trav�
 $ sudo add-apt-repository ppa:deadsnakes/ppa
 $ sudo apt-get update
 $ sudo apt-get install python3.6
+```
+
+#### Arch Linux.
+```bash
+pacman -S python
 ```
 ## Clonar Repositorio.
 
