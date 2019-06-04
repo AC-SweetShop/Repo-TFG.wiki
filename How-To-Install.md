@@ -68,6 +68,23 @@ El hash que nos devuelve tenemos que vereficarlo y comprobarlo con los hashes de
 
 Si el hash coincide querrá decir que la integridad de los datos es correcta.
 
+Lo siguiente que deberemos hacer es introducir el siguiente comando para comenzar con la instalación de Anaconda
+```bash
+bash Anaconda3-2019.03-Linux-x86_64.sh
+```
+A partir de aquí el instalador nos dirá algo como  “In order to continue the installation process, please review the license agreement.” Pulsaremos Enter y veremos los terminos de la licencia.
+Una vez dentro de las condiciones, bajamos hasta abajo del todo e introducimos "Yes" para aceptar.
+
+En el siguiente paso el instalador nos preguntará si queremos instalar Anaconda en la localización por defecto.
+Para abortar o cambiar el destino podemos pulsar CTRL-C. Si se acepta el lugar por defecto es instalador nos mostrará algo como:
+
+```bash
+PREFIX=/home/<user>/anaconda<2 or 3>
+```
+
+Para finalizar el instalador nos preguntará si queremos iniciar Anaconda a través de 'conda init'. Es recomendable elegir esta opción para comprobar que todo se ha instalado correctamente.
+
+
 
 ## Clonar Repositorio.
 
