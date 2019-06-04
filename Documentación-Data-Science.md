@@ -2,11 +2,27 @@
 
 ## Análisis de Datos
 
-### Calidad de los datos.
+### Calidad de los datos (QA).
+Un  análisis o plan QA (Quality Assurance) es un plan con el que se persigue el "aseguramiento de la calidad".
+Este término puede ser aplicado tanto al ciclo de desarrollo de una aplicación o software como a los pasos necesarios para tratar un DataSet y que los datos tengan la calidad suficiente. En el caso de nuestro proyecto realizamos estos pasos de QA para poder crear modelos de predicción.
 
-### Valores Extremos (Outliers).
+Un Data Quality Manager por norma general suele exigir los siguientes atributos de un conjunto de datos:
+- Completitud.
+- Validez.
+- Unacidad.
+- Integridad.
+- Precisión.
+- Coherencia.
+- Confiabilidad
 
-### Agrupación y Distribución de Variables.
+En el proyecto los datasets se tratan según la necesidad del mismo. En el fichero de documentación sobre Análisi de Datos se tratan los siguientes aspectos del dataset:
+- **Duplicados**.  
+-- Asegurarse de que datos que no debieran estar duplicados no lo están (por ejemplo, numeros de telefono)  
+-- Revisar si hay columnas que tengan un alto numero de duplicados, ya que pueden no aportar mucha informacion  
+- **Valores Inexistentes**.
+- **Valores Extremos (Outliers)**.
+-- Son aquellos valores que tienen un score 'Z' mayor de tres, es decir, que se alejan 3 veces o más de la desviación standard de la media  
+- **Agrupación y Distribución de variables**
 
 ## Visualización de Datos
 
