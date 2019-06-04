@@ -22,6 +22,14 @@ En este paso se verifica que no haya datos que esten repetidos y deban ser unico
 - **Valores Extremos (Outliers)**.  
 Son aquellos valores que tienen un score 'Z' mayor de tres, es decir, que se alejan 3 veces o más de la desviación standard de la media  
 ### Distribución de Variables.
+Es importante comprobar que las variables siguen una distribución normal, ya que muchos algoritmos de regresión asumen que la distribución de las mismas lo es.
+
+En estadística y probabilidad se llama distribución normal o distribución de Gauss a una de las distribuciones de probabilidad de variable continua que con más frecuencia aparece.
+Esta distribución también es importante por su relación con la estimación por mínimos cuadrados. Algunos ejemplos de variables asociadas a fenómenos naturales que siguen el modelo normal son:
+- Estatura de personas.
+- El efecto de un fármaco.
+- El cociente intelectual en un grupo de personas.
+
 
 ### Comparaciones.
 
