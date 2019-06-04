@@ -1,5 +1,5 @@
 * Home
 1. Documentación
-   - Documentación DataScience
-   - Documentación Machine Learning
-2. [How To Install](How To Install)
+   - [Documentación DataScience](https://github.com/AC-SweetShop/Repo-TFG/wiki/Documentaci%C3%B3n-Data-Science)
+   - [Documentación Machine Learning](https://github.com/AC-SweetShop/Repo-TFG/wiki/Documentaci%C3%B3n-Machine-Learning)
+2. [How To Install](https://github.com/AC-SweetShop/Repo-TFG/wiki/How-To-Install)
