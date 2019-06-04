@@ -36,6 +36,7 @@ En esta gráfica, la linea verde representaría la distribución normal estánda
 Para implementar los modelos de regresión, en el proyecto se comprueban las variables lineales y categóricas.  
 
 ### Comparaciones.
+Para finalizar el análisis compararemos los distintos registros por variables. Esto nos ayudará a ver las diferencias entre unos resultados y otros. Para ello en el proyecto se han agrupado variables y se han comparado por su media y se han comparado las tendencias temporales
 
 #### Enlace a Documentos:
 - [Análisis Exploratorio de Datos](https://github.com/AC-SweetShop/Repo-TFG/blob/master/DATA%20SCIENCE/DS-004:%20Analisis%20Exploratorio%20de%20Datos/DS-004%20Analisis%20Exploratorio%20de%20Datos.ipynb)  
