@@ -30,7 +30,7 @@ Esta distribución también es importante por su relación con la estimación po
 - El efecto de un fármaco.
 - El cociente intelectual en un grupo de personas.
 
-![distribucion_gauss](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Normal_distribution_pdf.png/325px-Normal_distribution_pdf.png)
+![distribucion_gauss](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Normal_distribution_pdf.png/325px-Normal_distribution_pdf.png)  
 En esta gráfica, la linea verde representaría la distribución normal estándar.
 
 Para implementar los modelos de regresión, en el proyecto se comprueban las variables lineales y categóricas
