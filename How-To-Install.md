@@ -45,6 +45,8 @@ en hilos paralelos para acelerar su compilación.
 $ make -j 8
 ```
 ## Instalación Anaconda Navigator.
+Anaconda Navigator es una suite de código abierto que abarca una serie de aplicaciones, librerías y conceptos diseñados para el desarrollo de Data Science con Python. Funciona como un gestor de entorno, por la colección de más de 720 paquetes de código abierto.
+![anaconda_data_science](https://blog.desdelinux.net/wp-content/uploads/2017/09/Anaconda-Distribution-Diagram-1068x689.png)  
 Para instalar Anaconda Navigator, serán necesarias una serie de Dependencias para Qt (framework para aplicaciones de escritorio). Para instalar las dependecias ejecutamos el siguiente comando en función al sistema que tengamos instalado.
 #### Debian
 ```bash
@@ -83,7 +85,7 @@ PREFIX=/home/<user>/anaconda<2 or 3>
 ```
 
 Para finalizar el instalador nos preguntará si queremos iniciar Anaconda a través de 'conda init'. Es recomendable elegir esta opción para comprobar que todo se ha instalado correctamente.
-
+![portal_anaconda](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjl74168G4HVatul3sv3lGfEvaX11sAY5_-7ojdMeV52XI77-m)  
 
 
 ## Clonar Repositorio.
