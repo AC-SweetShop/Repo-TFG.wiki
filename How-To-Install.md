@@ -89,7 +89,7 @@ PREFIX=/home/<user>/anaconda<2 or 3>
 ```
 
 Para finalizar el instalador nos preguntará si queremos iniciar Anaconda a través de 'conda init'. Es recomendable elegir esta opción para comprobar que todo se ha instalado correctamente.
-![portal_anaconda](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReK-atZ4KTA4DVKW9t9_lZ35cZCk3hqF85l-0w7w53E94i0clq)  
+![portal_anaconda](https://cdn-images-1.medium.com/max/1000/1*dJ1YgepH0ZcoRQ1fHPbyHQ.png)  
 
 
 ## Clonar Repositorio.
