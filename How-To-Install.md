@@ -93,5 +93,16 @@ Para finalizar el instalador nos preguntará si queremos iniciar Anaconda a trav
 
 
 ## Clonar Repositorio.
+Para clonar el repositorio, vamos a la carpeta donde queramos que se guarden los cambios en local.
+Ejecutamos el comando **git clone** y una vez ejecutado se nos creará una carpeta con el nombre del Repositorio.
+```bash
+git clone https://github.com/AC-SweetShop/Repo-TFG.git
+```
 
 ## Apertura de documentos.
+Para abrir los documentos, abrimos la suite Anaconda-Navigator. Para ello ejecutamos el siguiente comando por terminal:
+```bash
+anaconda-navigator
+```
+
+Una vez se abrá el portal, abrimos el notebook de Jupyter. Una vez allí nos desplazamos por los directorios del repositorio local y abrimos el documento que nos interese consultar y/o modificar
